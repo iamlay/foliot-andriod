@@ -1,0 +1,5 @@
+-keepattributes *Annotation*, Signature, InnerClasses, EnclosingMethod
+-keep class com.iamlay.folio.core.models.** { *; }
+-keep class com.iamlay.folio.core.storage.** { *; }
+-keep class kotlinx.serialization.** { *; }
+-dontwarn com.google.mlkit.**

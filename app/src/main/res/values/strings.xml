@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Foliot</string>
+    <string name="widget_gift_card_name">礼品卡待用余额</string>
+    <string name="widget_gift_card_desc">按币种一览待兑换礼品卡余额与卡片数量。</string>
+    <string name="widget_train_ticket_name">经典火车票摆件</string>
+    <string name="widget_train_ticket_desc">在桌面陈列你的蓝色纪念车票，并提醒即将出发的车次。</string>
+</resources>
